@@ -34,7 +34,7 @@ az vm image terms show --publisher cisco --offer cisco-ise-virtual --plan cisco-
 After updating the `terraform.tfvars` file, run the below commands to apply the changes and bring Up the ISE stack:
 
 ```
-terraform init --upgrade \
+terraform init \
 -backend-config="resource_group_name=<resource_group_name>" \
 -backend-config="container_name=<container_name>" \
 -backend-config="storage_account_name=<storage_account_name>" \

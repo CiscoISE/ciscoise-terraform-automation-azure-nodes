@@ -6,6 +6,8 @@
 
 # Terraform lockfile
 **/.terraform.lock.hcl*
+!/examples/create-vm-with-existing-vnet/.terraform.lock.hcl
+!/examples/create-vm-with-new-vnet/.terraform.lock.hcl
 
 # .tfstate files
 **/*.tfstate
